@@ -34,7 +34,7 @@ def choose_imgage_file() -> Path:
     # backup plan. If no window can be shown (for example on a server with no screen), it asks you to type the path in the terminal instead.
     except TclError:
         # The .strip() calls remove stray spaces and quote marks, which you often get when you drag a file into a terminal.
-        fileName = input("Image path").strinp().strip("'").strip('"')
+        fileName = input("Image path").strip().strip("'").strip('"')
     finally:
         if root is not None:
             # always closes the hidden window, whether it worked or failed.
