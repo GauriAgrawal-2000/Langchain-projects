@@ -1,7 +1,7 @@
 [project]
-name = "beginner"
+name = "chef-agent"
 version = "0.1.0"
-description = "Add your description here"
+description = "LangChain learning notes and a chef agent that turns a photo of ingredients into recipes"
 readme = "README.md"
 authors = [
     { name = "Gaurirawal-2000", email = "gauriag1005@gmail.com" }
@@ -16,7 +16,7 @@ dependencies = [
 ]
 
 [project.scripts]
-beginner = "beginner:main"
+chef-agent = "chef_agent.main:main"
 
 [build-system]
 requires = ["uv_build>=0.13.15,<0.14.0"]
